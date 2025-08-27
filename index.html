@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DUCATI</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0 }
+    body { font-family: sans-serif; color: #fff; line-height: 1.5 }
+    header, footer {
+      background: #111;
+      text-align: center;
+      padding: 1rem;
+    }
+    header h1, footer p { font-size: 1.5rem }
+    section {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      background-position: center;
+      background-size: cover;
+      background-attachment: fixed;
+      z-index: 0;
+    }
+    .layer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+    }
+    h2 { font-size: 2.5rem; margin-bottom: 1rem }
+    .specs {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 1rem;
+      margin-top: 1rem;
+      text-align: left;
+      font-size: 1.1rem;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DUCATI</h1>
+  </header>
+
+  <section id="panigale-v4">
+    <div class="layer" style="background-image: url('https://paultan.org/image/2022/03/2022-Ducati-Panigale-V4-SP2-3-e1646965414831-1200x736.jpg');"></div>
+    <div class="content">
+      <h2>Panigale V4 / V4 S</h2>
+      <div class="specs">
+        <strong>Engine & Performance</strong><br>
+        - Completely redesigned superbike, inspired by Ducati 916 and MotoGP tech<br>
+        - Price starts at US$25,995 (base), US$33,895 (V4 S) :contentReference[oaicite:1]{index=1}<br>
+        <strong>Key Specs</strong><br>
+        (Add displacement, power, weight, etc.)
+      </div>
+    </div>
+  </section>
+
+  <section id="streetfighter-v4">
+    <div class="layer" style="background-image: url('https://autos.yahoo.com.tw/p/r/w1200/bike-trim/August2023/493899908cad3b7d71eb6a124a933258.jpeg');"></div>
+    <div class="content">
+      <h2>Streetfighter V4 / V4 S</h2>
+      <div class="specs">
+        - Naked hyper-naked version of Panigale<br>
+        - S model adds Öhlins semi-active suspension, swingarm upgrades :contentReference[oaicite:2]{index=2}<br>
+        <strong>Key Specs</strong><br>
+        (Add engine output, torque, weight, etc.)
+      </div>
+    </div>
+  </section>
+
+  <section id="panigale-v2">
+    <div class="layer" style="background-image: url('https://cdn-fastly.motorcycle.com/media/2024/09/15/133114/s-2025-ducati-panigale-v4s-review-gallery.jpg?size=720x845&nocrop=1');"></div>
+    <div class="content">
+      <h2>Panigale V2 / V2 S (2025)</h2>
+      <div class="specs">
+        - New 890 cc twin, lighter and more agile :contentReference[oaicite:3]{index=3}<br>
+        - Power: 120 hp @ 10,750 rpm; Torque: 93.3 Nm @ 8,250 rpm :contentReference[oaicite:4]{index=4}<br>
+        - Weight: 179 kg (base), 176 kg (V2 S) :contentReference[oaicite:5]{index=5}<br>
+        - Electronics: six-axis IMU, riding modes, Quickshift 2.0 etc.
+      </div>
+    </div>
+  </section>
+
+  <section id="scrambler-full-throttle">
+    <div class="layer" style="background-image: url('https://www.scramblerducati.com/wp-content/uploads/2024/10/Scrambler-Full-Throttle-MY25-pagina-prodotto-media-slider-1920x1080-05.jpg');"></div>
+    <div class="content">
+      <h2>Scrambler Full Throttle</h2>
+      <div class="specs">
+        - Retro on/off-road blend, powered by 803 cc air-cooled Desmodue, 72 hp @ 8,250 rpm, 48 lb-ft @ 7,000 rpm :contentReference[oaicite:6]{index=6}<br>
+        - Features: two ride modes, cornering ABS, adjustable traction control :contentReference[oaicite:7]{index=7}<br>
+        - Price: from US$12,395 (up to US$15,229 with extras) :contentReference[oaicite:8]{index=8}
+      </div>
+    </div>
+  </section>
+
+  <section id="desertx-discovery">
+    <div class="layer" style="background-image: url('https://images.ctfassets.net/x7j9qwvpvr5s/5l3kGX1Lwjlh6liDrH86Ov/4a09127b3d1a2fb13b6f4059630dd044/DesertX-Discovery-bags-360_00.png?w=1920&fm=webp&q=95');"></div>
+    <div class="content">
+      <h2>DesertX Discovery</h2>
+      <div class="specs">
+        - Adventure bike, 937 cc V-twin, 110 hp, 92 Nm torque :contentReference[oaicite:9]{index=9}<br>
+        - Adds standard rally gear: reinforced handguards, heated grips, navigation, central stand :contentReference[oaicite:10]{index=10}<br>
+        - Weight: ~187 kg (412 lb) dry :contentReference[oaicite:11]{index=11}
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>2025 Ducati Lineup — Feel the Power, Embrace the Ride.</p>
+  </footer>
+</body>
+</html>
